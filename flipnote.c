@@ -808,7 +808,11 @@ static void show_sd_error(App* app) {
    The model must not be held while a dialog is open.
    ================================================================ */
 static DialogMessageButton
-    ask(const char* header, const char* text, const char* left, const char* mid, const char* right) {
+    ask(const char* header,
+        const char* text,
+        const char* left,
+        const char* mid,
+        const char* right) {
     DialogsApp* d = furi_record_open(RECORD_DIALOGS);
     DialogMessage* msg = dialog_message_alloc();
     if(header) dialog_message_set_header(msg, header, 64, 4, AlignCenter, AlignTop);
